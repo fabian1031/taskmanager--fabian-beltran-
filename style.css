@@ -1,0 +1,52 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #f0f0f0;
+    font-family: sans-serif;
+    padding-top: 50px;
+}
+
+#contenedor {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 400px;
+}
+
+/* clase para ocultar elementos (Error y Cuadro "Otra") */
+.oculto {
+    display: none;
+}
+
+/* estilo de mi lista */
+.tarea-item {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    list-style: none;
+    background-color: transparent;
+}
+
+/* Estado: Tarea terminada */
+.terminada {
+    text-decoration: line-through;
+    background-color: #d4ffd4 !important; 
+}
+
+/* urgente */
+.es-urgente {
+    border: 2px solid red !important;
+    background-color: #fff0f0;
+}
+
+button {
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+#mensajeError {
+    color: red;
+    font-size: 0.8em;
+}

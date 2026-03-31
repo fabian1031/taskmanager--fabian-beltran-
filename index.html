@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Task Manager</title>
+  </head>
+  <body>
+    <div id="contenedor">
+      <p>
+        <span id="contadorHechas">0</span> de
+        <span id="contadorTotales">0</span> tareas completadas
+      </p>
+
+      <input type="text" id="ingresarTarea" placeholder="escribe la tarea" />
+
+      <br /><br />
+      <select id="categoriaTareas">
+        <option value="">Selecciona categoría...</option>
+        <option value="Trabajo">💼 Trabajo</option>
+        <option value="Estudio">📚 Estudio</option>
+        <option value="Personal">🏠 Personal</option>
+        <option value="Urgente">🚨 Urgente</option>
+        <option value="otra">Otra...</option>
+      </select>
+
+      <input
+        type="text"
+        id="otraCategoria"
+        placeholder="¿Cuál categoría?"
+        style="display: none"
+      />
+
+      <button onclick="agregarTarea()">agregar</button>
+      <span id="mensajeError" style="color: red; display: none"
+        >el campo esta vacio
+      </span>
+      <ul id="listaTareas"></ul>
+      <button id="botonLimpiarCompletadas">limpiar completadas</button>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
